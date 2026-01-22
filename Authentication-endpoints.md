@@ -5,7 +5,7 @@
     "password": "string"
 }
 ```
-### Response `200 OK`
+**Response `200 OK`**
 ```json
 {
     "username": "string",
@@ -26,7 +26,7 @@
     "password": "string"
 }
 ```
-### Response `200 OK`
+**Response `200 OK`**
 ```json
 {
     "token": "jwt-token"
