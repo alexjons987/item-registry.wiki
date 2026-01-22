@@ -2,11 +2,11 @@
 ```
 Authorization: Bearer <jwt-token>
 ```
-### Response `200 OK`
+**Response `200 OK`**
 ```json
 []
 ```
-### Response `403 Forbidden`
+**Response `403 Forbidden`**
 ```json
 {
     "timestamp": "string",
