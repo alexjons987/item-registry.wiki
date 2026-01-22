@@ -1,4 +1,3 @@
-# Inventory (Item)
 ### GET `/inventory`
 ```
 Authorization: Bearer <jwt-token>
