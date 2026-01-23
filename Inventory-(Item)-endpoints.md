@@ -3,11 +3,11 @@
 ```
 Authorization: Bearer <jwt-token>
 ```
-**Response `200 OK`**
+#### **Response `200 OK`**
 ```json
 []
 ```
-**Response `403 Forbidden`**
+#### **Response `403 Forbidden`**
 ```json
 {
     "timestamp": "<timestamp>",
@@ -34,7 +34,7 @@ Authorization: Bearer <jwt-token>
     "value": "9001"
 }
 ```
-**Response `200 OK`**
+#### **Response `200 OK`**
 ```json
 {
     "id": 1,
@@ -45,7 +45,7 @@ Authorization: Bearer <jwt-token>
     "value": "9001"
 }
 ```
-**Response `400 Bad Request`**
+#### **Response `400 Bad Request`**
 ```json
 {
     "error": "<error-message>",
@@ -64,11 +64,11 @@ Authorization: Bearer <jwt-token>
 ```
 Authorization: Bearer <jwt-token>
 ```
-**Response `204 No Content`**
+#### **Response `204 No Content`**
 ```
 <no content>
 ```
-**Response `403 Forbidden`**
+#### **Response `403 Forbidden`**
 ```json
 {
     "error": "You do not have permission to delete this item",
@@ -76,7 +76,7 @@ Authorization: Bearer <jwt-token>
     "timestamp": "<timestamp>"
 }
 ```
-**Response `404 Not Found`**
+#### **Response `404 Not Found`**
 ```json
 {
     "error": "Item with ID {id} does not exist",
@@ -98,7 +98,7 @@ Authorization: Bearer <jwt-token>
     "level": 10
 }
 ```
-**Response `200 OK`**
+#### **Response `200 OK`**
 ```json
 {
     "id": 1,
@@ -109,7 +109,7 @@ Authorization: Bearer <jwt-token>
     "value": "9001"
 }
 ```
-**Response `403 Forbidden`**
+#### **Response `403 Forbidden`**
 ```json
 {
     "error": "You do not have permission to edit this item",
@@ -117,7 +117,7 @@ Authorization: Bearer <jwt-token>
     "timestamp": "<timestamp>"
 }
 ```
-**Response `404 Not Found`**
+#### **Response `404 Not Found`**
 ```json
 {
     "error": "Item with ID {id} does not exist",
